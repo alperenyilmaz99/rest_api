@@ -21,8 +21,8 @@ Projede kullanıcı yönetimi ve ürün (item) yönetimi için kapsamlı bir API
 ### Docker ile (Önerilen)
 
 ```bash
-git clone https://github.com/alperenyilmaz99/rest-api-case.git
-cd rest-api-case
+git clone https://github.com/alperenyilmaz99/rest_api.git
+cd rest_api
 
 cp env.example .env
 docker-compose up -d
